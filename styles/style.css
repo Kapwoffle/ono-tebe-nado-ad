@@ -53,6 +53,7 @@
 
 .cover {
   position: relative;
+  min-height: 757px;
   padding: 156px 50px 50px;
   color: #fff;
   background-image: url(../images/cover.jpg);
